@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+google-genai
+groq
+duckduckgo-search
+beautifulsoup4
+requests
+flask
